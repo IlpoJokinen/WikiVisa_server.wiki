@@ -7,6 +7,7 @@
    - [[sprint 3]]
 - [[Project Technologies]]
    - [[Libraries used]]
+- [[Installation]]
 - [[DevOps]]
 - [[Contributors]]
 - [[Roadmap]]

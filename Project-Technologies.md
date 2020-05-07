@@ -1,4 +1,4 @@
-Project is divided into 2 repositories Wikivisa_Client & Wikivisa_server. The reason behind this was only to get the project started fast even though later it would been better to have it all in one repository in github.
+Project is divided into 2 repositories [Wikivisa_Client](https://github.com/IlpoJokinen/WikiVisa_Client) & [Wikivisa_server](https://github.com/IlpoJokinen/WikiVisa_server). The reason behind this was only to get the project started fast even though later it would been better to have it all in one repository in github.
 
 
 ## Socket technology

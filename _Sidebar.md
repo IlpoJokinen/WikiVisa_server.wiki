@@ -8,6 +8,7 @@
 - [[Project Technologies]]
    - [[Libraries used]]
 - [[Installation]]
+- [[Testing]]
 - [[DevOps]]
 - [[Contributors]]
 - [[Roadmap]]

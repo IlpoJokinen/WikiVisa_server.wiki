@@ -9,6 +9,8 @@
    - [[Libraries used]]
 - [[Installation]]
 - [[Testing]]
+   - [[E2E]]
+   - [[CodeCoverage]]
 - [[DevOps]]
 - [[Contributors]]
 - [[Roadmap]]

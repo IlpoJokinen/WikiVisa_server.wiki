@@ -1,3 +1,3 @@
 DevOps
 
-![Jenkins](https://user-images.githubusercontent.com/10086608/81257061-fa4bdc80-903a-11ea-9041-916dd3567406.png)
+![Jenkins](https://user-images.githubusercontent.com/10086608/81258010-60d1fa00-903d-11ea-87bb-9999c06847b1.png)

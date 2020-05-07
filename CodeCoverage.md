@@ -3,7 +3,7 @@
 Only way to collect code coverage information without building own webpack configuration or ejecting was to install react-app-rewired package. This way create-react-app webpack configuration can be overrided.
 
 
-So first needed to add the package to client repository
+So first we needed to add the package to client repository
 
 **`cd Wikivisa_Client && npm install react-app-rewired`**
 
@@ -36,4 +36,23 @@ module.exports = function override(config, env) {
   });
   return config;
 };
+```
+Because we using cypress plugin to collect the coverage information "on the fly" without instrumenting the code
+following configurations needed to be modified
+
+`In cypress plugins/index.js file`
+```javascript
+module.exports = (on, config) => {
+  require('@cypress/code-coverage/task')(on, config)
+  return config
+}
+```
+
+`In cypress support/index.js file`
+```javascript
+import './commands'
+import '@cypress/code-coverage/support'
+Cypress.Screenshot.defaults({
+    screenshotOnRunFailure: false
+  })
 ```

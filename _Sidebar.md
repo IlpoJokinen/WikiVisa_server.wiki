@@ -9,6 +9,7 @@
    - [[Libraries used]]
 - [[Installation]]
 - [[Using the Application]]
+- [[Automated Building and Deploying]]
 - [[Testing]]
    - [[Unit]]
    - [[E2E]]

@@ -56,3 +56,4 @@ Cypress.Screenshot.defaults({
     screenshotOnRunFailure: false
   })
 ```
+we also made failed tests screenshots to be disabled 

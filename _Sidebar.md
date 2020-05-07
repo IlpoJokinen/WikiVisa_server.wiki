@@ -8,6 +8,7 @@
 - [[Project Technologies]]
    - [[Libraries used]]
 - [[Installation]]
+- [[Using the Application]]
 - [[Testing]]
    - [[Unit]]
    - [[E2E]]

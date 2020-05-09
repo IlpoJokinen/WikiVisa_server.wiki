@@ -23,5 +23,5 @@ when game is started this is the view you get. Here just read question click on 
 
 <img width="1440" alt="5" src="https://user-images.githubusercontent.com/10086608/81481493-419fbc00-9239-11ea-834a-0c67d8dd2c15.png">
 
-After number of question which was set in create game settings view is asked will get game end results.
+After number of questions which was set in create game settings view is asked will get game end results.
 <img width="1440" alt="6" src="https://user-images.githubusercontent.com/10086608/81481495-42d0e900-9239-11ea-889e-5e5c2eccfc0b.png">

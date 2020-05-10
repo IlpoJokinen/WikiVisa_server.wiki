@@ -2,7 +2,7 @@ Project is divided into 2 repositories [Wikivisa_Client](https://github.com/Ilpo
 
 
 ## Socket technology
-Project uses socket to communicate between client annd server which in turn renders required inforrmation to the browser with React
+Project uses socket to communicate between client and server which in turn renders required information to the browser with React
 
 ![socket-io](https://user-images.githubusercontent.com/10086608/81252218-08473080-902e-11ea-95ad-d960f61a81fd.png)
 

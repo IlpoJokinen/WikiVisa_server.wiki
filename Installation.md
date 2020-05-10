@@ -43,7 +43,7 @@ After cloning both repositories and installing required packages like said earli
 Do following
 
 `cd WikiVisa_Client && npm run build`
-Copy the build folder to client repository root folder and rename it to client
+Copy the build folder to serverr repository root folder and rename it to client
 
 After that the server repository folder contains all required to run the application except the mysql server which can be also running in Heroku. So all need be done is to deploy it to Heroku with any method you prefer. Easiest way is to make own repository of the updated server repository folder push it to your own GitHub repository and link it with your Heroku account. Can read more here how to do that https://devcenter.heroku.com/articles/github-integration
 

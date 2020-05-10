@@ -65,3 +65,22 @@ endpont:
 
 "proxy": "http://localhost:3001"
 ```
+
+After both server and client are running 
+can run tests with cypress in server repository folder in order to collect coverage data.
+
+
+By running comand 
+```
+./node_modules/.bin/cypress run
+
+```
+
+You will run cypress without graphical UI for just collect data
+and you now should have coverage information saved to 
+.nyc_output folder and generated report from that to /coverage/lcov-report folder
+opening file /coverage/lcov-report/index.html with browser can inspect coverage of your application
+
+Here below is example what we got out from our application even if our test are lacking and therefore % of coverage is low
+
+<img width="1436" alt="coverage" src="https://user-images.githubusercontent.com/10086608/81490546-5bb6ba00-928c-11ea-94bc-631709e44ca2.png">

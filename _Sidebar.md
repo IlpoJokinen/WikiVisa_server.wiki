@@ -14,7 +14,7 @@
    - [[Unit]]
    - [[E2E]]
    - [[CodeCoverage]]
-- [[DevOps]]
+- [[CI]]
 - [[Contributors]]
 - [[Roadmap]]
 - [LICENSE](https://github.com/IlpoJokinen/WikiVisa_server/blob/master/LICENSE)

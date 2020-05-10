@@ -60,7 +60,8 @@ we also made failed tests screenshots to be disabled
 
 collecting coverage when having 2 services running on different ports need have in  
 ```
-client repository package.json file this added so cypress have access to other port endpont:
+client repository package.json file this added so cypress have access to other port 
+endpont:
 
 "proxy": "http://localhost:3001"
 ```

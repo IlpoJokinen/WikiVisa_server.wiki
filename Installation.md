@@ -8,20 +8,22 @@ After MySQL database is set up and required information is inserted there:
 
 
 ### make folder for the project
-
-`mkdir wikivisa`
+```shell
+mkdir wikivisa
+```
 
 ### clone both repositories to the folder
-
-`git clone https://github.com/IlpoJokinen/WikiVisa_server.git`
-
-`git clone https://github.com/IlpoJokinen/WikiVisa_Client.git`
+```shell
+git clone https://github.com/IlpoJokinen/WikiVisa_server.git
+git clone https://github.com/IlpoJokinen/WikiVisa_Client.git
+```
 
 ### install required packages to both repository folders
 
-`cd WikiVisa_server && npm install`
-
-`cd WikiVisa_Client && npm install`
+```shell
+cd WikiVisa_server && npm install
+cd WikiVisa_Client && npm install
+```
 
 Make <b>.env</b> file to server repository root folder with following information
 

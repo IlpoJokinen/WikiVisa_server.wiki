@@ -1,4 +1,4 @@
-Building and deployment through Jenkins
+Building and deployment through Jenkins to Heroku ([app](http://wikivisa.herokuapp.com/))
 
 Following scripts is needed to combine and build two required repositories
 
@@ -53,3 +53,6 @@ git commit -a -m 'new version'
 
 ## Git Publisher
 After successful build use Jenkins plugin "Git Publisher" to push build to wherever
+
+## Heroku listens Git's Prod branch for changes
+Heroku pulls changes and deploys them automatically

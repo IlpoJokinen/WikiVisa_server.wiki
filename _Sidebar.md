@@ -2,9 +2,9 @@
 -----------
 - [[About]]
 - [[Project Overview]]
-   - [[sprint 1]]
-   - [[sprint 2]]
-   - [[sprint 3]]
+   - [[Sprint 1]]
+   - [[Sprint 2]]
+   - [[Sprint 3]]
 - [[Project Technologies]]
    - [[Libraries used]]
 - [[Installation]]

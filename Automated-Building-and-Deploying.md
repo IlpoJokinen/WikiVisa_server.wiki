@@ -2,6 +2,8 @@ Building and deployment through Jenkins
 
 Following scripts is needed to combine and build two required repositories
 
+![image](https://user-images.githubusercontent.com/15669666/81535601-c510f880-9372-11ea-8b6d-0074c4775bdf.png)
+
 ## Build shell script:
 
 ```shell
